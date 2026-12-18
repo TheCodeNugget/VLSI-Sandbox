@@ -1,0 +1,7 @@
+rptchk.sh
+*Zone.Identifier
+
+*/runs/*
+!*/runs/*/
+*/runs/*/*
+!*/runs/*/final/
